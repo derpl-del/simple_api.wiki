@@ -82,7 +82,7 @@
 }
 ```
 ## Invalid Flow (invalid searchword value)
-![grpc 3](https://user-images.githubusercontent.com/60681701/129472486-58136e4e-d9c2-4e45-9be1-626d4460a957.png)
+![grpc 3](https://user-images.githubusercontent.com/60681701/129473522-a47b01e3-cd2a-4ba3-8874-28aafadd43cc.png)
 ### Request 
 ```json
 {
@@ -95,7 +95,7 @@
 ```json
 {
   "list": [],
-  "trxid": "20210815091438",
+  "trxid": "20210815161157",
   "error_code": "2",
   "error_message": "searchword cannot be null"
 }
@@ -103,7 +103,7 @@
 
 # Test Rest
 ## Valid Flow
-![post 1](https://user-images.githubusercontent.com/60681701/129472488-fee9b203-46b8-4ac6-ab97-a5e471a878e7.png)
+![post 1](https://user-images.githubusercontent.com/60681701/129473482-627a6ab5-6909-4fc5-9135-0926b7430876.png)
 
 ### Request 
 ```json
@@ -115,7 +115,7 @@
 ### Response
 ```json
 {
-    "trxid": "20210815091747",
+    "trxid": "20210815161350",
     "errorCode": "0",
     "errorMessage": "success",
     "list": [
